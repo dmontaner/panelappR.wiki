@@ -56,20 +56,3 @@ dev.off ()
 
 ![](plots/panel_cluster.png)
 
-Or a svg version:
-
-
-```r
-svg ("plots/panel_cluster.svg", width = 30, height = 15)
-plot (k, hang = -1, main = "Euclidean distance", sub = "", xlab = "panels")
-dev.off ()
-```
-
-```
-# png 
-#   2
-```
-
-
-Find the [SVG plot here](plots/panel_cluster.svg)
-
