@@ -1,15 +1,13 @@
 
 
+
 [PanelApp]: https://panelapp.extge.co.uk/crowdsourcing/PanelApp/Login "PanelApp Home Page"
 
 [Ensembl]: http://www.ensembl.org/index.html "Ensembl web site"
 [Biomart]: http://www.ensembl.org/biomart/martview "Ensembl Biomart web site"
 
 
-Download data
-================================================================================
-
-All __CURATED ????__ data in the current release of [PanelApp] can be downloaded using the `paDownload` function.
+All public data in the current release of [PanelApp] can be downloaded using the `paDownload` function.
 
 ```{r, results = 'hide'}
 library (panelappR)
