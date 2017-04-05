@@ -1,2 +1,2 @@
-- [Download and annotate PanelApp data](d010_download_and_annotate)
-- [Export data: XLS and sqlite](d020_export)
+- [Download and annotate PanelApp data](Download-and-annotate)
+- [Export data: XLS and sqlite](Export)
