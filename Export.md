@@ -9,7 +9,7 @@ This is because those 2 data frames contain text field with _tab_ and _newline_ 
 
 
 ```r
-paExport.xlsx (pad, file = "data/data_panelapp.xlsx")
+paExport.xlsx (pad, file = "data/panelapp_data.xlsx")
 ```
 
 ## SQLite format
@@ -19,7 +19,7 @@ The `protect`  parameter should be set to FALSE if you want to overwrite the _sq
 
 
 ```r
-paExport.sqlite (pad, file = "data/panelap_data.sqlite", protect = FALSE)
+paExport.sqlite (pad, file = "data/panelapp_data.sqlite", protect = FALSE)
 ```
 
 ```
