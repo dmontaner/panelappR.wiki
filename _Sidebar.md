@@ -1,2 +1,3 @@
 - [Download and annotate PanelApp data](Download-and-annotate)
 - [Export data: XLS and sqlite](Export)
+- [Gene to panel matrix](Gene-panel-matrix)
