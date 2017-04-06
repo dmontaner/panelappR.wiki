@@ -18,9 +18,10 @@ Thus it should be easier to spot the untrimmed values.
 nt <- paNeedsTrim (pad)
 
 for (ta in names (nt)) {
-    cat ("\n====================", ta, "====================\n")
     tabla <- nt[[ta]]
     if (nrow (tabla) > 0) {
+        cat ("\n====================", ta, "====================\n")
+        print (nrow (tabla))
         print (head (tabla))
     }
 }
@@ -28,15 +29,15 @@ for (ta in names (nt)) {
 
 ```
 # 
-# ==================== panels ====================
-# 
 # ==================== disorders ====================
+# [1] 1
 #                                                          Panel_Name
 # 1 "Paediatric congenital malformation-dysmorphism-tumour syndromes"
 #                                                   Relevant_disorders
 # 1 "Paediatric congenital malformation-dysmorphism-tumour syndromes "
 # 
 # ==================== genes ====================
+# [1] 4
 #                    Panel_Name GeneSymbol LevelOfConfidence Penetrance
 # 1         "Hereditary ataxia"   "TUBB4A"    "HighEvidence" "Complete"
 # 2         "Hereditary ataxia"   "ELOVL5"     "LowEvidence" "Complete"
@@ -54,6 +55,7 @@ for (ta in names (nt)) {
 # 4 "Other - please provide details in the comments "
 # 
 # ==================== evidences ====================
+# [1] 13
 #                                                                         Panel_Name
 # 1                             "Amyotrophic lateral sclerosis/motor neuron disease"
 # 2                             "Amyotrophic lateral sclerosis/motor neuron disease"
@@ -70,6 +72,7 @@ for (ta in names (nt)) {
 # 6 "RNASEH2B"     " Eligibility statement prior genetic testing"
 # 
 # ==================== publications ====================
+# [1] 397
 #                        Panel_Name GeneSymbol Publications
 # 1               "Agranulocytosis"     "TCN2"  " 18956255"
 # 2               "Agranulocytosis"     "TCN2"  " 20352340"
@@ -79,6 +82,7 @@ for (ta in names (nt)) {
 # 6 "A- or hypo-gammaglobulinaemia"    "NFKB2"  " 25237204"
 # 
 # ==================== phenotypes ====================
+# [1] 4410
 #                                             Panel_Name GeneSymbol
 # 1 "Amyotrophic lateral sclerosis/motor neuron disease"     "NEFH"
 # 2 "Amyotrophic lateral sclerosis/motor neuron disease"  "SLC52A3"
@@ -93,7 +97,5 @@ for (ta in names (nt)) {
 # 4                         " central adrenal insufficiency"
 # 5                                  " immune dysregulation"
 # 6                                " hypogammaglobulinaemia"
-# 
-# ==================== ensembl ====================
 ```
 

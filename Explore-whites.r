@@ -19,9 +19,10 @@
 nt <- paNeedsTrim (pad)
 
 for (ta in names (nt)) {
-    cat ("\n====================", ta, "====================\n")
     tabla <- nt[[ta]]
     if (nrow (tabla) > 0) {
+        cat ("\n====================", ta, "====================\n")
+        print (nrow (tabla))
         print (head (tabla))
     }
 }
